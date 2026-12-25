@@ -96,7 +96,6 @@ export function renderHierarchy() {
     row.addEventListener('click', e => {
       if (e.target.closest('.row-eye') || e.target.closest('.row-lock') || e.target.closest('.row-caret')) return;
       select(obj);
-      app.transform.setMode(app.mode === 'select' ? 'select' : app.mode);
     });
     row.querySelector('.row-caret').addEventListener('click', e => {
       e.stopPropagation();

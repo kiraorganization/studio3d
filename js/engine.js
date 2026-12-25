@@ -25,7 +25,7 @@ export function initEngine(canvas, viewportEl) {
   renderer.shadowMap.enabled = true;
   renderer.shadowMap.type = THREE.PCFSoftShadowMap;
   renderer.toneMapping = THREE.ACESFilmicToneMapping;
-  renderer.toneMappingExposure = 1.05;
+  renderer.toneMappingExposure = 1.22;
   app.renderer = renderer;
 
   const scene = new THREE.Scene();
@@ -36,7 +36,7 @@ export function initEngine(canvas, viewportEl) {
   camera.position.set(7.2, 5.6, 9.4);
   app.camera = camera;
 
-  const hemi = new THREE.HemisphereLight(0xbfa8ff, 0x14101f, 1.15);
+  const hemi = new THREE.HemisphereLight(0xc9b5ff, 0x191325, 1.35);
   scene.add(new THREE.AmbientLight(0x6d5aa8, 0.35));
   scene.add(hemi);
   const dir = new THREE.DirectionalLight(0xfff4ff, 2.6);

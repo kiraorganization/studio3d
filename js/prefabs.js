@@ -77,7 +77,7 @@ const PART_GEO = {
     const parts = [];
     for (let i = 0; i < 26; i++) {
       const x = (r() - 0.5) * 8.2, z = (r() - 0.5) * 8.2, y = 0.6 + r() * 2.4;
-      parts.push({ geo: new THREE.BoxGeometry(0.5 + r() * 0.5, 0.045, 0.045), m: mat4(x, y, z) });
+      parts.push({ geo: new THREE.BoxGeometry(0.55 + r() * 0.55, 0.06, 0.06), m: mat4(x, y, z) });
     }
     return merge(parts);
   },
@@ -174,7 +174,7 @@ export const ASSETS = [
     parts: [
       ['base', 'القاعدة', { color: '#241d3a' }],
       ['roads', 'الشوارع', { color: '#3a3158' }],
-      ['buildings', 'المباني', { color: '#3d3163', extra: { metalness: 0.35, roughness: 0.45 } }],
+      ['buildings', 'المباني', { color: '#4b3d7d', extra: { metalness: 0.3, roughness: 0.5 } }],
       ['neon', 'النيون', { color: '#a855f7', extra: { emissive: new THREE.Color('#a855f7'), emissiveIntensity: 1.6, metalness: 0.1, roughness: 0.5 } }]
     ] },
   { id: 'tower', name: 'برج', badge: 'مركّب', cat: 'prefab',
