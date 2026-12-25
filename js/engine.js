@@ -444,8 +444,11 @@ export function setCameraSpeed(v) {
 export function setPlaying(on) {
   app.playing = !!on;
   document.body.classList.toggle('playing', app.playing);
-  if (app.playing) { app.transform.detach(); }
-  else if (app.selection && app.mode !== 'select') app.transform.attach(app.selection);
+  if (app.playing) { app.transform.detach(); app.boxHelper.visible = false; }
+  else {
+    if (app.selection && app.mode !== 'select') app.transform.attach(app.selection);
+    if (app.selection) { app.boxHelper.setFromObject(app.selection); app.boxHelper.visible = true; }
+  }
   setTimeout(resize, 60);
   emit('playing', app.playing);
 }
