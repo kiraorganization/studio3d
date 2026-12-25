@@ -1,0 +1,7 @@
+{
+  "name": "kira-studio-3d",
+  "version": "1.0.0",
+  "private": true,
+  "description": "KIRA Studio 3D - browser 3D world editor built on three.js",
+  "scripts": { "start": "python3 -m http.server 8099" }
+}
