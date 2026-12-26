@@ -37,3 +37,5 @@ js/panels.js      الشجرة، الخصائص، المكتبة، الطرفي�
 js/ui.js          الأدوات، القوائم، الأوامر، النشر، الحفظ
 vendor/           three.js r160 + OrbitControls + TransformControls + BufferGeometryUtils
 ```
+
+الموقع: https://kiraorganization.github.io/studio3d/
